@@ -1,0 +1,18 @@
+aws_region    = "us-east-1"
+project_name  = "certmanager"
+environment   = "dev"
+
+vpc_cidr = "10.0.0.0/16"
+
+db_instance_class = "db.t3.micro"
+db_name           = "certmanager"
+db_username       = "certmanager"
+db_password       = "CHANGE_ME_STRONG_PASSWORD"
+
+backend_cpu           = 512
+backend_memory        = 1024
+backend_desired_count = 2
+
+frontend_cpu           = 256
+frontend_memory        = 512
+frontend_desired_count = 2
