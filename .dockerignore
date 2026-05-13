@@ -1,0 +1,11 @@
+.git
+.gitignore
+.github
+*.md
+frontend
+infra
+docker-compose.yml
+.dockerignore
+**/target
+**/node_modules
+**/.next
